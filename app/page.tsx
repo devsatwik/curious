@@ -5,7 +5,7 @@ import ScrollHighlight from "@/components/curious/ScrollHighlight";
 import CurReveal from "@/components/curious/CurReveal";
 
 export const metadata: Metadata = {
-  title: "Satwik Relwani ・ Curious by Default",
+  title: "Satwik Relwani ・ Driven by Curiosity",
   description:
     "Product Manager, builder, and tinkerer turning curiosity into shipped products.",
 };
@@ -54,8 +54,8 @@ function Hero() {
 
       <div className="relative z-10 mx-auto w-full max-w-5xl">
         <h1 className="cur-serif text-[clamp(3.5rem,12vw,9rem)] italic leading-[0.95] tracking-tight">
-          <span className="block">Curious</span>
-          <span className="block">by Default</span>
+          <span className="block">Driven by</span>
+          <span className="block">Curiosity</span>
         </h1>
 
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/85 sm:text-xl">

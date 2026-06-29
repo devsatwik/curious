@@ -21,7 +21,7 @@ npm run build    # production build
 
 ## Two design options
 - **`/`** — minimal editorial layout (Sanjay-Menon-inspired), red palette, scroll reveals + testimonials slider.
-- **`/curious`** — bold "Curious by Default" layout (Adarsh-Shandilya-inspired): aurora red gradient + particles, scroll-scrubbed word highlighting, morphing pill→••• nav, glass chips, floating iridescent décor, 3 work cards, and a giant "Curious?" watermark. Fonts: Instrument Serif + Geist.
+- **`/curious`** — bold "Driven by Curiosity" layout (Adarsh-Shandilya-inspired): aurora red gradient + particles, scroll-scrubbed word highlighting, morphing pill→••• nav, glass chips, floating iridescent décor, 3 work cards, and a giant "Curious?" watermark. Fonts: Instrument Serif + Geist.
 
 Pick whichever you prefer; the other route can be deleted.
 
